@@ -3,7 +3,15 @@ Multimodal Vision Agent
 基于本地多模态视觉模型与深度学习图像增强模型，
 构建集图像内容理解、图像质量分析、低照度图像增强
 及可视化交互于一体的智能图像处理系统。
-
+           用户输入图像
+                ↓
+          Gradio Web UI
+                ↓
+         图像处理功能模块
+        ↙       ↓       ↘
+   VLM API   图像分析   M2模型推理
+        ↘       ↓       ↙
+            结果反馈
 ***核心功能***
 
 - 本地多模态视觉模型部署与 API 调用
@@ -29,6 +37,8 @@ Multimodal Vision Agent
 ![Batch Processing](assets/batch_demo.png)
 
 ***项目演示视频
+[点击观看项目演示视频](demo/demo.mp4)
+
 ***后续开发计划
 
 - [ ] 多模态自然语言交互集成
